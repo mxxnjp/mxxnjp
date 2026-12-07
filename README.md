@@ -1,16 +1,15 @@
-## Hi there 👋
+### 안녕하세요, 문준표입니다.
 
-<!--
-**mxxnjp/mxxnjp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**🔬 Research**
+- 「지도 미세조정 중 지시문 변경에 따른 재적응 비대칭성 분석」 — KSC 2026 Accepted
+- TIME Labs 하계 연구 프로젝트: SFT vs. ICL 귀인 분석 비교
 
-Here are some ideas to get you started:
+**🧭 AXIS**
+한국외대 AI데이터융합학부 AI 학술학회 AXIS를 만들고 회장을 맡고 있습니다.
+→ [AXIS 홈페이지](https://mxxnjp.github.io/AXIS_Homepage/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🛠 Tech**
+Python · PyTorch · Git
+
+**📫 Contact**
+carmun0923@hufs.ac.kr
